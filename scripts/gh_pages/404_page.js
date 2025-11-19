@@ -1,0 +1,11 @@
+// Captura o caminho original antes de cair no 404
+var path = window.location.pathname;
+var search = window.location.search;
+var hash = window.location.hash;
+var redirect = path + search + hash;
+
+// Salva o caminho original no sessionStorage
+sessionStorage.setItem("redirect", redirect);
+
+// Redireciona para o index.html
+window.location.replace("/");
